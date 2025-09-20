@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.build/
+.python-version
+.env
+.venv
+venv/
+ENV/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Node (if any static tooling)
+node_modules/
+
+# Render/Heroku cache
+*.sqlite3
+
+# Firebase
+.firebase/
+
+# Others
+*.bak
+*.tmp
